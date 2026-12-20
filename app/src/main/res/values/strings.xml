@@ -19,7 +19,7 @@
     <string name="export_path" translatable="false">Shinkai updates/</string>
 
     <!-- Placeholders: {branch} is net.pixelos.version; {device} is ro.custom.device. -->
-    <string name="updater_server_url" translatable="false">https://raw.githubusercontent.com/PixelOS-AOSP/official_devices/{branch}/API/updater/{device}.json</string>
+    <string name="updater_server_url" translatable="false">https://cdn.asterisxx-builds.my.id/alioth/rom/ShinkaiProject/alioth.json</string>
     <string name="changelog_url" translatable="false">https://raw.githubusercontent.com/PixelOS-AOSP/official_devices/{branch}/API/updater/changelogs/{device}.md</string>
     <string name="certified_prop_url" translatable="false">https://raw.githubusercontent.com/PixelOS-AOSP/official_devices/{branch}/API/updater/CertifiedProps/certified_build_props.apk</string>
 
