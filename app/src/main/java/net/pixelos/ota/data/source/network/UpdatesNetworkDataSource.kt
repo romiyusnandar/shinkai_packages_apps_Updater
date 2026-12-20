@@ -20,6 +20,8 @@ class UpdatesNetworkDataSource(private val context: Context) {
             require(base.startsWith("https://")) {
                 "Update server URL must use HTTPS: $base"
             }
+            if ("{device}" !in base && "{branch}" !in base) return base
+
             require(DeviceInfoUtils.device.isNotBlank()) {
                 "Missing ro.custom.device"
             }
